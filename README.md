@@ -2,9 +2,9 @@
 
 The public website for **T3rnel Power Testing** (`t3pt`), an autonomous multi-agent platform for testing web apps, APIs and security.
 
-Planned address: **https://testing.t3ratech.co.zw**, published with GitHub Pages.
+Live site: **https://power-testing.t3ratech.co.zw**. It is served by the hosted service, not from this repository.
 
-**Status: design only. The site has not been built yet.** The design is in [docs/SITE-DESIGN.md](docs/SITE-DESIGN.md).
+**Status: this repository holds the design for the fuller documentation site, which has not been built yet.** The design is in [docs/SITE-DESIGN.md](docs/SITE-DESIGN.md).
 
 ## What belongs here
 

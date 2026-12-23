@@ -6,13 +6,12 @@ A static site for T3rnel Power Testing. No client framework: plain HTML and CSS 
 
 1. Let a developer understand the product in one screen and install it in one command.
 2. Be easy for people and for AI agents to find, read and use.
-3. Stay fast, accessible and cheap: static files on GitHub Pages, nothing to operate.
+3. Stay fast, accessible and cheap: static files, nothing extra to operate.
 
 ## Address and hosting
 
-- Canonical address: `https://testing.t3ratech.co.zw` (one HTTPS origin; every canonical link, sitemap entry, social card and feed names it).
-- Hosting: GitHub Pages, deployed by a GitHub Actions workflow from the `main` branch.
-- The repository contains a `.nojekyll` file so that `.well-known/` files are served, and a `CNAME` file naming the host.
+- Canonical address: `https://power-testing.t3ratech.co.zw` (one HTTPS origin; every canonical link, sitemap entry, social card and feed names it).
+- Hosting: that address is already served by the hosted service, so these pages are published through it. This replaces the earlier plan for a separate GitHub Pages address.
 
 ## Pages
 
